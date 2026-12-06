@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0b0e14;
+  --color-paper: #f6f7f9;
+  --color-signal: #3b4fff;
+  --color-signal-dark: #2836cc;
+  --color-amber: #ffb020;
+  --color-line: #e4e6ec;
+  --color-muted: #6b7280;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+body {
+  @apply bg-paper text-ink antialiased font-sans;
+}
+
+.tag {
+  @apply font-mono text-xs tracking-wide uppercase text-muted;
+}
