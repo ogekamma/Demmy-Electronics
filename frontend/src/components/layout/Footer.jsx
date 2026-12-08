@@ -97,7 +97,6 @@ const Footer = () => {
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 py-5 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs font-mono text-white/40">
           <span>© {new Date().getFullYear()} Demmy Electronics</span>
-          <span>Built with React · Express · MongoDB</span>
         </div>
       </div>
     </footer>
